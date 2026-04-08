@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Auto Pause",
+  "version": "1.0",
+  "description": "Automatically pauses YouTube when you switch tabs and resumes when you return.",
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
